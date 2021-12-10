@@ -7,6 +7,10 @@ Specific parameters need to be sent to Google Analytics 4 in order to filter/cap
   2. Gclid: A url type variable to read the gclid parameter - To store the gclid Google identifier
   3. Dclid: A url type variable to read dclid parameter - To store the dclid Google identifier
 
+[[https://github.com/google/co-op-4-all/blob/main/images/coop_campaign.png]]
+
 ### Edit the GA4 Configuration
 
 Edit your GA4 configuration tag to include the variables as custom parameters
+
+[[https://github.com/google/co-op-4-all/blob/main/images/ga4_config.png]]

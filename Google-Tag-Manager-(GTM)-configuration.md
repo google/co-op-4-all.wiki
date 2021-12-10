@@ -11,6 +11,6 @@ Specific parameters need to be sent to Google Analytics 4 in order to filter/cap
 
 ### Edit the GA4 Configuration
 
-Edit your GA4 configuration tag to include the variables as custom parameters
+  1. Edit your GA4 configuration tag to include the variables as custom parameters
 
 [[https://github.com/google/co-op-4-all/blob/main/images/ga4_config.png]]

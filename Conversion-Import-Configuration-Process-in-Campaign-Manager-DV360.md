@@ -4,4 +4,4 @@ Co-op4All supports integrations for Offline Conversions Import in Campaign Manag
 
 Follow the steps below to configure the Offline Conversions Import functionality in Campaign Manager.
 
-1. Go to your Campaign Manager account and create a Profile Id in Campai
+1. Go to your Campaign Manager account and create a Profile Id

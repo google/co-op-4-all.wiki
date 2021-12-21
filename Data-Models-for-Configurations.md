@@ -1,5 +1,6 @@
 # Data Models
 Data model configurations for retailers and co-op campaigns.
+
 In order to start the execution of a co-op campaign, it is required to add the retailer(s) configuration first. Once the retailer is created, several brand or co-op configurations can be added under that retailer. 
 
 ### CoopCampaign Configuration

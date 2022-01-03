@@ -1,3 +1,13 @@
 # Welcome to the Co-op4All Wiki!
 
-Before implementing Co-op4All, please review each section of the wiki for more information.
+### How to start using Co-op4All?
+
+1. Download the code and deploy the solution.
+2. Go to the UI in App Engine and register the retailer(s).
+3. Select the brands to run the co-op campaigns with.
+   3.1 Check with each brand the UTM parameters and filters for the configuration.
+4. In the same UI in App Engine add new co-op configurations for each brand.
+5. Configure the Offline Conversions Import for Google Ads (optional if only using the reporting part of the solution). See more details here.
+6. Configure the Offline Conversions Import for Campaign Manager / DV360. (optional if only using the reporting part of the solution). See more details here.
+
+Before implementing Co-op4All, please review carefully each section of the wiki for more information.

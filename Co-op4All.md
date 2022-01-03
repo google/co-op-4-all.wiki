@@ -5,6 +5,7 @@
 1. Download the code and deploy the solution.
 2. Go to the UI in App Engine and register the retailer(s).
 3. Select the brands to run the co-op campaigns with.
+   
    3.1 Check with each brand the UTM parameters and filters for the configuration.
 4. In the same UI in App Engine add new co-op configurations for each brand.
 5. Configure the Offline Conversions Import for Google Ads (optional if only using the reporting part of the solution). See more details here.

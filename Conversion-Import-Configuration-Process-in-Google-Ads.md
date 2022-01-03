@@ -6,6 +6,8 @@ Follow the steps below to configure the Offline Conversions Import functionality
 
 1. Access you Google Ads account and go to the 'Conversions' option in the Measurement section, under the 'Tools & Settings' menu.
 
+[[https://github.com/google/co-op-4-all/tree/main/images/google_ads_oci/1.png]]
+
 2. Click on the 'New Conversion Action' button to create a new 'Conversion Action'.
 
 3. Click on the 'Import' option and then select the 'Other data sources or CRMs' option. Then, click on the 'Track conversions from clicks' option and click 'Continue'.

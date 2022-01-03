@@ -11,5 +11,7 @@
 5. Configure the Offline Conversions Import for Google Ads (optional if only using the reporting part of the solution). See more details [here](https://github.com/google/co-op-4-all/wiki/Conversion-Import-Configuration-Process-in-Google-Ads).
 6. Configure the Offline Conversions Import for Campaign Manager / DV360. (optional if only using the reporting part of the solution). See more details [here](https://github.com/google/co-op-4-all/wiki/Conversion-Import-Configuration-Process-in-Campaign-Manager-DV360
 ).
+7. Monitor the solution and check the generated tables in BigQuery.
+8. Connect each generated table to the Data Studio template. See more details here.
 
 Before implementing Co-op4All, please review carefully each section of the wiki for more information.

@@ -9,6 +9,6 @@
    3.1 Check with each brand the UTM parameters and filters for the configuration.
 4. In the same UI in App Engine, add new co-op configurations for the selected brands.
 5. Configure the Offline Conversions Import for Google Ads (optional if only using the reporting part of the solution). See more details here.
-6. Configure the Offline Conversions Import for Campaign Manager / DV360. (optional if only using the reporting part of the solution). See more details here.
+6. Configure the Offline Conversions Import for Campaign Manager / DV360. (optional if only using the reporting part of the solution). See more details [here](https://github.com/google/co-op-4-all/wiki/Conversion-Import-Configuration-Process-in-Google-Ads).
 
 Before implementing Co-op4All, please review carefully each section of the wiki for more information.

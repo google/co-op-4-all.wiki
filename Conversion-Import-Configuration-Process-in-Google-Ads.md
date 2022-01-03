@@ -6,11 +6,15 @@ Follow the steps below to configure the Offline Conversions Import functionality
 
 1. Access you Google Ads account and go to the 'Conversions' option in the Measurement section, under the 'Tools & Settings' menu.
 
-[[https://github.com/google/co-op-4-all/tree/main/images/google_ads_oci/1.png]]
+[[https://github.com/google/co-op-4-all/blob/main/images/google_ads_oci/1.png]]
 
 2. Click on the 'New Conversion Action' button to create a new 'Conversion Action'.
 
+[[https://github.com/google/co-op-4-all/blob/main/images/google_ads_oci/2.png]]
+
 3. Click on the 'Import' option and then select the 'Other data sources or CRMs' option. Then, click on the 'Track conversions from clicks' option and click 'Continue'.
+
+[[https://github.com/google/co-op-4-all/blob/main/images/google_ads_oci/4.png]]
 
 4. Then, the new page will show the configuration for the new conversion action. 
    
@@ -21,6 +25,8 @@ Follow the steps below to configure the Offline Conversions Import functionality
    4.3 Select the 'Every' option to define how many conversions to count per click or interaction
    
    4.4 Click on the 'Create and Continue' button.
+
+[[https://github.com/google/co-op-4-all/blob/main/images/google_ads_oci/5.png]]
 
 5. Once the conversion action has been created, the conversions upload needs to be scheduled in order to import the conversions to Google Ads. 
    
@@ -36,3 +42,5 @@ Follow the steps below to configure the Offline Conversions Import functionality
    5.5 Configure the 'Time' to '2:00 PM' or any other time in the afternoon after that.
    
    5.6 Click on the 'Save & Preview' button and the scheduler will be ready to pull the conversions.
+
+[[https://github.com/google/co-op-4-all/blob/main/images/google_ads_oci/7.png]]

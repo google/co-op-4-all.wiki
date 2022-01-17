@@ -12,6 +12,6 @@
 6. Configure the Offline Conversions Import for Campaign Manager / DV360. (optional if only using the reporting part of the solution). See more details [here](https://github.com/google/co-op-4-all/wiki/Conversion-Import-Configuration-Process-in-Campaign-Manager-DV360
 ).
 7. Monitor the solution and check the generated tables in BigQuery.
-8. Connect each generated table to the Data Studio template (one dashboard per brand). See more details here.
+8. Connect each generated table to the Data Studio template (one dashboard per brand). See more details [here](https://datastudio.google.com/c/reporting/fb386247-efc7-4d1c-a420-dd49c0727df0/page/p_nzimbnc5nc/preview).
 
 Before implementing Co-op4All, please review carefully each section of the wiki for more information.

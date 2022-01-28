@@ -7,7 +7,7 @@ The amount should be minimal since Co-op4All does not pass the free tier limits 
 * Display
 * Video (if the user clicks on it)
 
-### How often the dashboard updates?
+### How often does the dashboard update?
 Every day, every 1 hour.
 
 ### Who runs the campaigns?

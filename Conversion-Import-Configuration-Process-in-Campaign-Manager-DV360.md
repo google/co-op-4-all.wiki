@@ -19,7 +19,7 @@ Follow the steps below to configure the Offline Conversions Import functionality
 
 [[https://github.com/google/co-op-4-all/blob/main/images/cm_dv360_oci/4.png]]
 
-   2.1 Assign an email address for the profile. **IMPORTANT**: this user has to be the same user that generated the tokens (access and refresh) in the deployment step.
+   2.1 Assign an email address for the profile. **IMPORTANT**: this email has to be the App Engine Default service account email.
    
    2.2 Select the 'User role' created in step 1 and click the 'Save' button.
 

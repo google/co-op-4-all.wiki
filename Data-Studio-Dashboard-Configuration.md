@@ -6,7 +6,7 @@ To speed up the dashboards creation, a template has already been generated with 
 
 Please follow the steps below to configure each dashboard.
 
-1. Create a copy of the Data Studio dashboard by using the template [here](https://datastudio.google.com/c/reporting/fb386247-efc7-4d1c-a420-dd49c0727df0/page/p_nzimbnc5nc/preview).
+1. Create a copy of the Data Studio dashboard by using the template [here](https://lookerstudio.google.com/c/u/0/reporting/db05fb25-ca18-466d-8deb-c587b9f10e43/page/PRvwD/preview).
 2. Select the specific brand table from BigQuery in the 'New Data Source' dropdown to replace the dummy table in the 'Original Data Source' dropdown.
 3. Click on the 'Copy Report' button. 
 4. Note that the template already contains some charts with the main performance metrics.

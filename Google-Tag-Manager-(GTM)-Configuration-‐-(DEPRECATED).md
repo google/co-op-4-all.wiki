@@ -1,5 +1,4 @@
-# (**DEPRECATED** - This section is not required for the main version)
-# GTM Configuration
+ # GTM Configuration (**DEPRECATED** - This section is not required for the main version)
 
 Specific parameters need to be sent to Google Analytics 4 in order to filter/capture the required data from the BigQuery Export in BigQuery. Those parameters need to be configured using Google Tag Manager before using Co-op4All. The parameters will be sent as event parameters to GA4.
 
